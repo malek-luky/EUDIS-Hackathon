@@ -1,0 +1,13 @@
+{
+  "af_mode": "Manual",
+  "lens_position": 1,
+  "ae_enable": true,
+  "exposure_time": 10000,
+  "analogue_gain": 1,
+  "awb_enable": false,
+  "awb_mode": "Auto",
+  "brightness": 0,
+  "contrast": 1,
+  "saturation": 1,
+  "sharpness": 1
+}
